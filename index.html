@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saucepan – Kitchen notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>Notes from kitchens we've cooked in</h1>
+    <p>Real feedback from the people who open our boxes. Tap a note to read the full story.</p>
+  </header>
+
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search notes" aria-label="Search notes">
+    <div class="chips" id="chips" role="group" aria-label="Filter by rating"></div>
+    <select id="sort" aria-label="Sort notes">
+      <option value="top">Top rated</option>
+      <option value="new">Newest</option>
+    </select>
+  </div>
+
+  <p class="empty" id="empty" hidden>No notes match that search. Try a different word.</p>
+  <section class="wall" id="wall"></section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dName">
+  <button class="x" id="close" aria-label="Close">&times;</button>
+  <div class="stars" id="dStars"></div>
+  <p class="full" id="dText"></p>
+  <p class="meta"><b id="dName"></b><span id="dMeta"></span></p>
+  <div class="nav"><button id="dPrev">Previous note</button><button id="dNext">Next note</button></div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
